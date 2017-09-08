@@ -1,6 +1,5 @@
-
-
-**TCP/IP 계층모델**
+# NETWORK
+## TCP/IP 계층모델
 
 1. Newtwork Interface
 	- Hardware - Lan 카드
@@ -16,7 +15,7 @@
 	- 눈에 보이게 유저에게 서비스를 제공
 ---
 
-**ARP (Address Resolution Protocol)**
+## ARP (Address Resolution Protocol)
 : IP address(추상적) -> Mac address(기기주소) 전환하는 것.
 - 상대의 맥주소를 알고 있어야 데이터 전송이 가능.
 - 브로드캐스트를 통해 본인 IP가 아닌 컴퓨터는 무시하고,
