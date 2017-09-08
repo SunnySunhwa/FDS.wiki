@@ -55,9 +55,8 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
 ### NAPT (Network Address Port Translation)
 : 만약 포트가 동일한 host가 존재한다면, 포트를 변화시켜 찾아줌.
 
----
 
-## Trnasport
+### Transport
 : 데이터를 목적 프로그램에 전달, 포트에 따라 프로그램을 정의  
 (*하나의 host안에서 port번호는 운영체제에 따라 할당하고 관리하여 동일할 수 없다)
 
@@ -68,7 +67,7 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
 2. Registered port
 3. Dynamic port: Client program
 
-## TCP & UDP
+### TCP & UDP
 1. TCP
  - 도중에 데이터 손실이 일어났을때, 재전송해줌  
  - 데이터의 완벽성을 중요시함  
@@ -77,10 +76,11 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
  - 도중에 데이터 손실이 일어났을때, 재전송X.  
  - but, 속도가 빠름 (동영상 스트리밍, 온라인게임 등. 화면이 깨질지언정 전송)
 
-## Application
-
 ### URL (Uniform resource locator)
  - url은 사이트주소가 아닌, 리소스를 가리키는 것.
  - [형식] schema://host(computer).domain/directory/file  
  - [eg] www.naver.com, cloud.naver.com은 naver.com이라는 도메인안에 2개의 호스트가 존재)
 
+### AJAX
+ - 항상 새로 갱신하는 것이 아니라, 수정된 부분만 부분별로 불러들임
+ - 
