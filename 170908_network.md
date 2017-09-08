@@ -92,3 +92,14 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
  - 로그인상태를 유지하기 위해 sessionID라는 개념이 생김
  - Set-cookie를 통해 한번의 응답에 session ID를 생성해, cookie정보를 로컬 호스트에 저장  
  - 다음번 리퀘스트를 할때 sessionID를 함께 던져주어 세션이 꺼질때까지 로그인 상태인인것처럼 유지
+
+---
+# Memory
+## Memory hierarchy (메모리 계층구조)
+: 1에 가까울수록 속도는 빠르나, 용량은 작다.  
+
+
+1. register
+2. cache
+3. main memory (RAM)
+4. hard disc
