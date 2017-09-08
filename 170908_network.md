@@ -30,3 +30,50 @@ IP: 최종 목적지의 주소
 Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 보낼)  
 따라서, 한번 생긴 맥주소는 한번 쓰고 버림.
 
+
+### DNS (Domain Name System)
+: 매칭된 Ip주소로 전환  
+  
+
+### DNS Server
+:도메인과 Ip주소를 매칭하여 매핑시켜놓은 것
+
+1. Cache
+	- 유저가 입력했었던 도메인, IP내역을 가지고 있어 바로 반환
+2. Contents
+	- 새로이 입력된 도메인, IP내역을 찾는 서버
+
+---
+
+### NAT (Network Address Translation)
+: 호스트 간 데이터 공유 시, 공유기에서 Port를 기준으로  
+  Private network <-> Public Network 전환시켜줌.
+
+(*private은 public으로 접근 불가하기때문에, public으로 전환해야함)  
+
+
+
+### NAPT (Network Address Port Translation
+: 만약 포트가 동일하다면, 포트를 변화시켜 찾아줌.
+
+
+## Trnasport
+: 데이터를 목적 프로그램에 전달, 포트에 따라 프로그램을 정의. 
+(*port번호는 운영체제에 따라 할당, 운영체제가 관리하여 동일할 수 없다)
+
+1. well-known port: Server program
+ - 20, 21: FTP  
+ - 80: HTTP (web)  
+ - 443: HTTPS (보안)
+2. Registered port
+3. Dynamic port: Client program
+
+### TCP & UDP
+1. TCP
+ - 도중에 데이터 손실이 일어났을때, 재전송해줌  
+ - 데이터의 완벽성을 중요시함  
+
+2. UDP
+ - 도중에 데이터 손실이 일어났을때, 재전송X.  
+ - but, 속도가 빠름 (동영상 스트리밍, 온라인게임 등. 화면이 깨질지언정 전송)
+
