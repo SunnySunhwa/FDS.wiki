@@ -18,8 +18,8 @@
 ## ARP (Address Resolution Protocol)
 : IP address(추상적) -> Mac address(기기주소) 전환하는 것.
 - 상대의 맥주소를 알고 있어야 데이터 전송이 가능.
-- 브로드캐스트를 통해 본인 IP가 아닌 컴퓨터는 무시하고,
-	해당하는 IP가 본인의 맥주소를 라우터를 통해 요청한 컴퓨터에 전송.
+- 브로드캐스트를 통해 본인 IP가 아닌 host는 무시하고,
+	해당하는 IP가 본인의 맥주소를 라우터를 통해 요청한 host에 전송.
 
 
 
@@ -54,7 +54,7 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
 
 
 ### NAPT (Network Address Port Translation)
-: 만약 포트가 동일하다면, 포트를 변화시켜 찾아줌.
+: 만약 포트가 동일한 host가 존재한다면, 포트를 변화시켜 찾아줌.
 
 
 ## Trnasport
