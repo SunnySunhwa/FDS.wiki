@@ -53,13 +53,13 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
 
 
 
-### NAPT (Network Address Port Translation
+### NAPT (Network Address Port Translation)
 : 만약 포트가 동일하다면, 포트를 변화시켜 찾아줌.
 
 
 ## Trnasport
-: 데이터를 목적 프로그램에 전달, 포트에 따라 프로그램을 정의. 
-(*port번호는 운영체제에 따라 할당, 운영체제가 관리하여 동일할 수 없다)
+: 데이터를 목적 프로그램에 전달, 포트에 따라 프로그램을 정의  
+(*하나의 host안에서 port번호는 운영체제에 따라 할당하고 관리하여 동일할 수 없다)
 
 1. well-known port: Server program
  - 20, 21: FTP  
