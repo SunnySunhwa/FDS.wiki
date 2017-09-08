@@ -67,6 +67,7 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
 2. Registered port
 3. Dynamic port: Client program
 
+
 ### TCP & UDP
 1. TCP
  - 도중에 데이터 손실이 일어났을때, 재전송해줌  
@@ -80,6 +81,7 @@ Mac address: 근처에 있는 하드웨어의 주소 (최종목적지 다음에 
  - url은 사이트주소가 아닌, 리소스를 가리키는 것.
  - [형식] schema://host(computer).domain/directory/file  
  - [eg] www.naver.com, cloud.naver.com은 naver.com이라는 도메인안에 2개의 호스트가 존재)
+
 
 ### AJAX
  - 항상 새로 갱신하는 것이 아니라, 수정된 부분만 부분별로 불러들임
